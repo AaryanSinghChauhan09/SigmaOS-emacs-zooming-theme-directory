@@ -1,5 +1,5 @@
-// SPDX-License-Identifier: Apache-2.0
-//! SigmaOS-emacs-zooming-theme-directory — SigmaOS emacs-zooming-theme-directory component inspired by Linux Mint / Omarchy / Arch Linux.
+// SPDX-License-Identifier: GPL-3.0-or-later
+//! SigmaOS-emacs-zooming-theme-directory — SigmaOS emacs-zooming-theme-directory component SigmaOS-native component
 //!
 //! Theme/asset registry: name -> resource path with uniqueness and non-empty validation.
 //! Principles: single responsibility, fail-fast, defensive programming,
